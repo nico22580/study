@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    @media screen and (max-width:768px) {
+      /*margin: 0;
+      padding: 0;
+      box-sizing: border-box;*/
+
+    }
+}
+
+body{
+  background-color: #C38D0F;
+}
+
+.decoration {
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+    /* background-image: ; */
+    h1{
+      /*size: 80px;*/
+      font-size: 40px;
+      /* 太さ */
+      font-weight: 900;
+      /* 行間 */
+      line-height: 2;
+      /* 文字の間 */
+      letter-spacing: 5px;
+      @media screen and (max-width:768px) {
+        font-size: 24px;
+      }
+    }
+    p{
+      font-size: 20px;
+      font-weight: 200;
+      line-height: 2;
+      letter-spacing:2px;
+    }
+    h2{
+      font-size: 40px;
+      font-weight: 900;
+      letter-spacing: 5px;
+    }
+}
+
+.background_img{
+    width: 100%;
+    margin-right: 0;
+    margin-left: 0;
+    /* background-size: content;
+    background-attachment: scroll; */
+    position: absolute;
+    @media  and (max-width:768px) {
+      width: 100%;
+      margin-right: 0;
+      margin-left: 0;
+    }
+}
+
+.main-visual{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: url("img/Rectangle\ 8.png") no-repeat center center / cover;
+    @media screen and (max-width:768px) {
+        max-width: 100%;
+      }
+}
+
+
+.about{
+    text-align: right;
+    display: flex;
+    justify-content:space-between;
+    justify-content:space-around;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    .neko{
+        width: 40%;
+        text-align: right;
+        /*display: flex;
+        justify-content: flex-end;*/
+    }
+    .neko_1{
+        border-radius: 10px;
+        width: 100%;
+        @media screen and (max-width:768px) {
+          width: 320px;
+          border-radius: 0 10px 10px 0;
+          /*margin-left:20px;*/
+        }
+    }
+    .profile{
+      width: 500px;
+      h2{
+        color:#2dbfc7;
+      }
+      .mdi_instagram{
+        /*background-color:;*/
+        filter: brightness(0) saturate(100%) invert(52%) sepia(85%) saturate(402%) hue-rotate(145deg) brightness(88%) contrast(88%);
+      }
+      .Vector{
+        filter: brightness(0) saturate(100%) invert(52%) sepia(85%) saturate(402%) hue-rotate(145deg) brightness(88%) contrast(88%);
+      
+      }     
+      @media screen and (max-width:768px) {
+        max-width: 100%;
+        h1{
+          text-align: left;
+          width:90%;
+          margin:auto;
+        }
+        h3{
+          text-align: left;
+          width: 90%;
+          margin: auto;
+        }
+        h2{
+          text-align: left;
+          width: 90%;
+          margin: auto;
+        }
+        p{
+          font-size: 14px;
+          text-align: left;
+          width:90%;
+          margin:auto;
+        }
+        .profile-sns-img{
+          text-align: left;
+          width: 90%;
+          margin: auto;
+        }
+      }
+    }
+    @media screen and (max-width:768px) {
+      display: flex;
+      flex-direction: column;
+    }
+}
+
+.skill-text{
+  font-size: 40px;
+  font-weight:bold;
+  color:#0E8B8C;
+  text-align: center;
+}
+.tool{
+  text-align: center;
+}
+.skill-section-python{
+  text-align: center;
+  margin-bottom: 40px;
+  @media screen and (max-width:768px) {
+    img{
+      width: 350px;
+      }
+  }
+}
+.pyhon-text{
+  text-align: center;
+}
+.skill-section-otherlng{
+  flex-direction: row;
+  display: flex;
+  justify-content: space-around;
+  @media screen and (max-width:768px) {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.lang-css1{
+  text-align: center;
+  img{
+    border-radius: 10px;
+  }
+}
+.lang-html1{
+  text-align: center;
+  img{
+    border-radius: 10px;
+  }
+}
+.lang-JS1{
+  text-align: center;
+  img{
+    border-radius: 10px;
+  }
+}
+.Works-section{
+  padding-top: 130px;
+  margin-bottom: 80px;
+  position:relative;
+  /*text-align: center;*/
+  @media screen and (max-width:768px) {
+    position:relative;
+    padding-top: 90px;
+  }
+}
+
+.Works-text{
+  position: absolute;
+  top: 0px;
+  left: -20px;
+  font-size: 130px;
+  font-weight:bolder;
+  color:#012E2E;
+  opacity: 0.3;
+  /*text-align: center;*/
+  @media screen and (max-width:768px) {
+    /*width: 100%;*/
+    font-size: 100px;
+    position: absolute;
+  }
+}
+.Works-text2{
+  /* position: absolute; */
+  padding-left: 100px;
+  font-size:35px;
+  @media screen and (max-width:768px) {
+    font-size: 30px;
+  }
+}
+.works-img{
+  display: flex;
+  flex-direction:row;
+  justify-content:space-between;
+  img{
+    width:24%;
+  }
+  @media screen and (max-width:768px) {
+    display: flex;
+    flex-direction: column;
+    img{
+    width: 100%;
+    margin-bottom:10px;
+    }
+  }
+}
+.works-img2{
+  display:flex;
+  flex-direction:row;
+  justify-content: space-between;
+  margin-top: 10px;
+  img{
+    width: 24%;
+  }
+  @media screen and (max-width:768px) {
+    display: flex;
+    flex-direction: column;
+    img{
+      width: 100%;
+      margin-bottom:10px;
+      }
+  }
+}
+.works-img3{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 10px;
+  margin-bottom:450px;
+  img{
+    width: 24%;
+    margin-bottom:10px;
+  }
+  @media screen and (max-width:768px) {
+    display: flex;
+    flex-direction: column;
+    /*max-width: 100%;*/
+    img{
+      width: 100%;
+      .works-img3-4{
+        /*height:290px;*/
+      }
+    }
+  }
+}
+
+
+
+
+/* スクロールCSS */
+.fadeIn {
+	opacity: 0;
+	transition-duration: 1000ms;
+	transition-property: opacity, transform;
+}
+
+.fadeIn-up {
+	transform: translate(0, 50px);
+}
+
+.fadeIn-down {
+	transform: translate(0, -50px);
+}
+
+.fadeIn-left {
+	transform: translate(-50px, 0);
+}
+
+.fadeIn-right {
+	transform: translate(50px, 0);
+}
+
+.fadeIn.scrollin {
+	opacity : 1;
+	transform : translate(0, 0);
+}
+
+/* スクロールアニメーション */
+
+.clipTo{
+	transition-duration: 1000ms;
+	transition-property: clip-path;
+	transition-timing-function: cubic-bezier(.49,-.01,.01,.72);
+	// transition-delay: 100ms;
+}
+
+.clipTo-right {
+	clip-path: inset(0 100% 0 0);
+}
+
+.clipTo-bottom {
+	clip-path: inset(0 0 100% 0);
+}
+
+.clipTo-left {
+	clip-path: inset(0 0 0 100%);
+}
+
+.clipTo-top {
+	clip-path: inset(100% 0 0 0);
+}
+
+.clipTo.scrollin {
+	clip-path: inset(0 0 0 0);
+}
